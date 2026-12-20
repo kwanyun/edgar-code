@@ -155,6 +155,8 @@ sample indexes, and explicit training/validation manifests. See
 
 ## Validation
 
+If you installed only the inference dependencies, add the [test extra](pyproject.toml) from the repository root with `python -m pip install -e ".[test]"` to install pytest. The full `.[train,test]` installation already includes it.
+
 ```bash
 python -m pytest -q
 ```
