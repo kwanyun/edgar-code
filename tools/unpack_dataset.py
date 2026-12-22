@@ -45,6 +45,7 @@ def unpack(package, output):
                     or ".." in relative.parts
                     or "\\" in member.name
                     or ":" in member.name
+                    or not relative.parts
                     or relative.parts[0] != "triplets"
                 ):
                     raise ValueError(f"Invalid archive member: {member.name}")
