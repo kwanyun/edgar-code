@@ -103,7 +103,7 @@ The trainer combines pixel, LPIPS, Gram, expression-feature, and MoE balancing
 losses. It writes local JSONL metrics and complete checkpoints. No W&B account is
 required. Add `--initialize checkpoints/edgar_exp6.pt` to fine-tune, or
 `--resume outputs/train/step_005000.pt` with a new output directory to continue a run.
-`--steps` always specifies the total target update count.
+`--steps` always specifies the total target update count. For example, if you resume from `step_005000.pt` with `--steps 40000`, 35,000 updates remain. Set `--output` to a new directory for the resumed run.
 
 The example uses a release-defined identity-disjoint split for new training.
 The accompanying `manifest.json` preserves the recovered training loader's sorted
