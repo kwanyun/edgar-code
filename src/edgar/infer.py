@@ -40,7 +40,7 @@ def main():
         else sorted(
             p
             for p in source.rglob("*")
-            if p.suffix.lower() in {".png", ".jpg", ".jpeg"}
+            if p.is_file() and p.suffix.lower() in {".png", ".jpg", ".jpeg"}
         )
     )
     if not files:
